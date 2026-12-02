@@ -12,7 +12,7 @@ export DEPLOY_OPENGL=1
 export DEPLOY_VULKAN=1
 
 # Deploy dependencies
-quick-sharun ./AppDir/bin/*
+quick-sharun ./AppDir/bin/* /usr/lib/libssl.so.3
 
 # Turn AppDir into AppImage
 quick-sharun --make-appimage

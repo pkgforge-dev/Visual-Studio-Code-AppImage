@@ -43,6 +43,7 @@ sed -i \
 	-e 's/@@ICON@@/visual-studio-code/g'      \
 	-e 's/@@URLPROTOCOL@@/vscode/g'           \
 	-e 's/@@NAME_LONG@@/Visual Studio Code/g' \
+	-e 's/@@DESKTOP_NAME@@/code/g'            \
 	./AppDir/code.desktop ./AppDir/share/applications/code-url-handler.desktop
 
 # not needed
